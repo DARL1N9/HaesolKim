@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAESOL KIM Portfolio</title>
+<meta name="claude:search" content="A graphic design portfolio website for designer Haesol Kim, with four sections: digital media, advertising, branding and editorial. Visitors pick a category from colorful folder tabs, scroll through each project with its overview and details, and open any image in a full-screen viewer. Soft blush-pink pages, pastel folder tabs, outlined computer-monitor frames and pixel cursors, like a playful designer's personal site.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f3e8e4;--ink:#3b383f;--sub:#6c6670;--line:#2f2c33;--pink:#d2627a;--y:#f6df85;--g:#bfe39a;--b:#cfe2ee;--p:#f5c3cf;--w:#fff;--disp:"Archivo",Pretendard,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='28' viewBox='0 0 11 14' shape-rendering='crispEdges'%3E%3Cpath d='M0 0h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H7v1h1v1h1v1H7v-1H6v-1H5v1H4v1H3v1H0z' fill='%23000'/%3E%3Cpath d='M1 2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H6v1h1v1h1v1H7v-1H6v-1H5v-1H4v1H3v1H2v1H1z' fill='%23fff'/%3E%3C/svg%3E") 1 1,auto}
+img{display:block;max-width:100%;height:auto}
+a,button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='28' viewBox='0 0 13 14' shape-rendering='crispEdges'%3E%3Cpath d='M3 0h2v5h6v1h1v1h1v4h-1v2h-1v1H4v-1H3v-1H2v-1H1V9H0V7h2v1h1z' fill='%23000'/%3E%3Cpath d='M4 1v8H3V8H1v1h1v1h1v1h1v1h1v1h5v-1h1v-2h1V7h-1V6H5V1z' fill='%23fff'/%3E%3C/svg%3E") 7 1,pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{position:fixed;left:0;right:0;top:0;z-index:20;transform:translateY(-100%);transition:transform .3s;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e7dcd8}
+header.top.on{transform:none}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font:expanded 15px var(--disp);letter-spacing:.18em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.menu{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px 10px 3px 3px;background:var(--c);transition:transform .15s}
+.menu a:hover{transform:translateY(-3px)}
+@media(max-width:620px){.menu a{padding:5px 9px;font-size:12px}.menu .full{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">HAESOL KIM</a>
+    <nav class="menu" aria-label="카테고리">
+      <a href="#digital" style="--c:var(--y)">Digital<span class="full"> Media</span></a>
+      <a href="#advertising" style="--c:var(--g)">Ad<span class="full">vertising</span></a>
+      <a href="#branding" style="--c:var(--b)">Brand<span class="full">ing</span></a>
+      <a href="#editorial" style="--c:var(--p)">Edit<span class="full">orial</span></a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.cover,.toc{position:relative;min-height:100svh;overflow:hidden;background:var(--bg)}
+.cover{display:grid;place-items:center;padding:clamp(70px,10vw,120px) clamp(16px,5.5vw,104px)}
+.corner{position:absolute;font-size:clamp(12px,1.05vw,19px);font-weight:500;color:var(--ink);text-decoration:none}
+.corner.c-tl{top:clamp(28px,7.9vh,84px);left:clamp(16px,5.5vw,104px)}
+.corner.c-tl::before{content:"";display:block;width:40px;height:6px;background:#d4787e;margin-bottom:12px}
+.corner.c-tr{top:clamp(46px,9.6vh,100px);right:clamp(16px,4.7vw,88px);font:expanded clamp(13px,1.2vw,22px) var(--disp);letter-spacing:.35em;font-weight:700}
+.corner.c-bl{bottom:clamp(28px,7.5vh,72px);left:clamp(16px,5.5vw,104px)}
+.corner.c-br{bottom:clamp(28px,7vh,66px);right:clamp(16px,4.7vw,88px)}
+.hl{background:linear-gradient(transparent 55%,#d4787e 55%,#d4787e 85%,transparent 85%)}
+.cover svg{width:min(100%,1500px);height:auto;display:block}
+.toc .corner.c-tl{text-transform:uppercase}
+.toc{display:flex;flex-direction:column;justify-content:flex-end;padding-top:clamp(110px,16vh,200px)}
+.toc svg{display:block;width:100%;height:auto}
+@media(max-width:700px){.cover{min-height:75svh}.toc{min-height:0}}
+.toc a .f{transition:transform .25s ease}
+.toc a:hover .f,.toc a:focus-visible .f{transform:translateY(-14px)}
+.toc a:focus-visible{outline:none}
+.toc text{font:expanded 500 40px var(--disp);fill:#4a4a4a}
+.fhand{position:absolute;left:0;top:0;z-index:5;pointer-events:none;opacity:0;transform-origin:35.3% 0;rotate:-38deg;will-change:translate}
+.toc.follow .fhand{opacity:1}.toc.follow .hand{opacity:0}
+.toc.follow,.toc.follow *,.stage.follow,.stage.follow *{cursor:none!important}
+.stage .cur{transition:left .45s ease,top .45s ease;will-change:left,top}
+.stage.follow .cur{transition:none}
+.gcur{position:fixed;left:0;top:0;z-index:50;pointer-events:none;height:auto;opacity:0}
+.gcur.show{opacity:1}
+html.gfollow,html.gfollow *{cursor:none!important}
+.hand{animation:tap 1.6s ease-in-out infinite;transform-box:fill-box}
+@keyframes tap{50%{transform:translate(-8px,-8px)}}
+</style>
+<section class="cover" id="top">
+  <span class="corner c-tl">LESSON 01.</span>
+  <span class="corner c-tr">HAESOL KIM</span>
+  <svg viewBox="0 0 1500 610" role="img" aria-label="PORTFOLIO">
+    <rect x="85" y="146" width="1363" height="359" fill="#efd0c9"/>
+    <line x1="85" y1="98" x2="85" y2="505" stroke="#d4787e" stroke-width="6"/>
+    <line x1="1448" y1="146" x2="1448" y2="554" stroke="#d4787e" stroke-width="6"/>
+    <circle cx="85" cy="98" r="49" fill="#d4787e"/>
+    <circle cx="1449" cy="554" r="49" fill="#d4787e"/>
+    <text x="767" y="405" text-anchor="middle" textLength="1294" lengthAdjust="spacingAndGlyphs" style="font:expanded 500 194px var(--disp);fill:#4a494b">PORTFOLIO</text>
+  </svg>
+  <span class="corner c-bl">HOW TO BE A <span class="hl">GOOD DESIGNER</span></span>
+  <a class="corner c-br" href="#toc">TAKE A LOOK!</a>
+</section>
+
+<section class="toc" id="toc" aria-label="목차">
+  <img class="fhand" src="img/ui/cursor-hand.png" alt="" aria-hidden="true">
+  <span class="corner c-tl">Table of contents</span>
+  <svg viewBox="0 0 1872 830" stroke="#4a4a4a" stroke-width="2.5" stroke-linejoin="round">
+    <g transform="translate(0,-222)">
+    <a href="#digital" aria-label="Digital Media"><g class="f">
+      <path fill="#f5e19c" d="M6,1080V363Q6,323 46,323H845L890,250Q896,242 910,242H1300Q1314,242 1322,252L1363,323H1834Q1874,323 1880,343V1080Z"/>
+      <path fill="#e5dad5" d="M62,352L1865,370V1080H62Z"/>
+      <path fill="#fff" d="M46,381H1847V1080H46Z"/>
+      <text x="1105" y="310" text-anchor="middle" textLength="368" lengthAdjust="spacing" stroke="none">DIGITAL MEDIA</text>
+    </g></a>
+    <a href="#advertising" aria-label="Advertising"><g class="f">
+      <path fill="#c1d8a2" d="M6,1080V478Q6,438 46,438H546L590,366Q596,358 610,358H1005Q1019,358 1027,368L1065,438H1834Q1874,438 1880,458V1080Z"/>
+      <path fill="#fff" d="M46,492H1847V1080H46Z"/>
+      <text x="807" y="424" text-anchor="middle" textLength="355" lengthAdjust="spacing" stroke="none">ADVERTISING</text>
+    </g></a>
+    <a href="#branding" aria-label="Branding"><g class="f">
+      <path fill="#ccdfe8" d="M6,1080V588Q6,548 46,548H228L270,475Q276,467 290,467H688Q702,467 710,477L747,548H1834Q1874,548 1880,568V1080Z"/>
+      <path fill="#fff" d="M300,634L1847,601L1851,1080H300Z"/>
+      <text x="490" y="528" text-anchor="middle" textLength="294" lengthAdjust="spacing" stroke="none">BRANDING</text>
+    </g></a>
+    <a href="#editorial" aria-label="Editorial"><g class="f">
+      <path fill="#f2c9cb" d="M6,1080V690L64,608Q72,597 88,597H480Q494,597 503,608L543,662H1834Q1874,662 1880,682V1080Z"/>
+      <path fill="#fff" d="M46,710L1847,735V1080H42Z"/>
+      <path fill="#f2c9cb" d="M6,1080V812Q6,772 46,772H1834Q1874,772 1880,792V1080Z"/>
+      <text x="283" y="659" text-anchor="middle" textLength="310" lengthAdjust="spacing" stroke="none">EDITORIAL</text>
+      <g transform="translate(1178,742) rotate(-38)"><g class="hand"><image href="img/ui/cursor-hand.png" x="0" y="0" width="150" height="194"/></g></g>
+    </g></a>
+    </g>
+  </svg>
+</section>
+
+<style>
+.band{background:#fff;border-block:1px solid #e7dcd8}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.band .small::before{background:var(--k)}
+.chip{background:var(--c);font-size:13px;font-weight:700;padding:3px 14px;letter-spacing:.04em}
+.proj{padding-block:clamp(40px,7vw,90px)}
+.proj+.proj{padding-top:0}
+.head{position:relative;max-width:900px;margin:0 auto}
+.bubble{position:absolute;right:-2%;top:14%;background:var(--k);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:8px 22px;font-weight:800;font-size:clamp(14px,1.8vw,20px);box-shadow:3px 3px 0 var(--line);white-space:nowrap}
+.bubble::after{content:"";position:absolute;left:18px;bottom:-9px;width:14px;height:14px;background:var(--k);border-left:1.5px solid var(--line);border-bottom:1.5px solid var(--line);transform:skewY(-35deg) rotate(-8deg)}
+@media(max-width:640px){.bubble{position:static;display:inline-block;margin:0 0 18px}.head{text-align:center}}
+.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:clamp(36px,6vw,72px)}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+h3{font-size:15px;margin:28px 0 8px;font-weight:800}
+h3::before{content:"";display:block;width:20px;height:3px;background:var(--line);margin-bottom:8px}
+.en{color:var(--sub);font-size:14px;margin:0}
+p.body{margin:0;max-width:62ch;color:#4a4650}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;margin:0;font-size:14px}
+dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
+.tools{display:flex;gap:5px;justify-content:flex-end}
+.tl{display:grid;place-items:center;width:26px;height:26px;border-radius:6px;font:700 12px Pretendard,sans-serif;background:#001e36;color:#31a8ff}
+.tl.ai{background:#330000;color:#ff9a00}.tl.pr{background:#00005b;color:#9999ff}.tl.id{background:#49021f;color:#ff3366}.tl.mj{padding:0;border-radius:6px;object-fit:cover}
+.tl.gen{background:#fff;color:var(--ink);border:1.5px solid var(--line);width:auto;padding:0 6px}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:2px 12px;font-size:13px;font-weight:600}
+.zoom{display:block;padding:0;border:0;background:none;width:100%;overflow:hidden}
+.zoom img{transition:transform .35s}
+.zoom:hover img{transform:scale(1.03)}
+.grid{display:grid;gap:clamp(6px,1vw,12px);margin-top:clamp(28px,5vw,56px)}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.frame{border:1.5px solid var(--line);box-shadow:5px 5px 0 var(--line);background:#fff}
+.posters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.tape{position:relative}
+.tape>span{position:absolute;z-index:2;top:-12px;left:-10px;background:var(--k);border:1.5px solid var(--line);font:expanded 11px var(--disp);letter-spacing:.12em;padding:3px 12px;transform:rotate(-8deg)}
+.tape>span.r{left:auto;right:-10px;top:auto;bottom:-10px;transform:rotate(-8deg)}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:clamp(48px,7vw,96px)}
+@media(max-width:820px){.sub{grid-template-columns:1fr}}
+.sub article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:480px){.sub article{grid-template-columns:1fr}}
+.sub h4{margin:0 0 4px;font-size:18px}
+</style>
+
+<style>
+.stage{position:relative;width:min(100%,1150px);margin:0 auto;aspect-ratio:5369/3552}
+@media(min-width:1000px){.stage{width:min(78vw,1150px);translate:11.6% 0}}
+.stage .mon{position:absolute;left:0;top:0;width:76.77%;height:auto}
+.stage .scr{position:absolute;left:2.87%;top:4.03%;width:71.02%;height:63.94%;overflow:hidden;background:#111}
+.stage .scr>*{display:block;width:100%;height:100%;padding:0;border:0}
+.stage .scr img,.stage .scr video{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
+.stage .scr .zoom:hover img{transform:none}
+.stage .scr>.vctl{position:absolute;left:2.5%;bottom:4%;width:auto;height:auto;display:flex;gap:6px;z-index:2}
+.vctl button{height:clamp(28px,2.6vw,36px);min-width:clamp(28px,2.6vw,36px);padding:0 10px;border-radius:99px;border:1.5px solid #fff;background:rgba(0,0,0,.55);color:#fff;font:600 clamp(11px,.9vw,13px) Pretendard,sans-serif;width:auto}
+.stage .scr>.vbig{position:absolute;left:50%;top:78%;translate:-50% -50%;width:clamp(48px,6vw,84px);height:clamp(48px,6vw,84px);border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.45);color:#fff;font-size:clamp(18px,2vw,30px);padding:0 0 0 .2em;z-index:2;transition:opacity .2s}
+.vbig.off{opacity:0;pointer-events:none}
+.vctl button:hover{background:rgba(0,0,0,.8)}
+.stage .bub{position:absolute;left:61.02%;top:12.08%;height:auto;z-index:4;transform-origin:2% 95%;transition:transform .45s cubic-bezier(.3,1.9,.5,1)}
+.stage .bub:hover{transform:scale(1.08) rotate(-4deg) translateY(-4%)}
+.stage .cur{position:absolute;left:62.5%;top:61%;width:7.3%;height:auto;z-index:3;pointer-events:none}
+</style>
+<!-- DIGITAL MEDIA -->
+<div class="band" id="digital" style="--k:var(--y);--c:var(--y)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">DIGITAL MEDIA</span></div></div>
+<section class="proj wrap" style="--k:#f5b041">
+  <div class="stage">
+    <img class="mon" src="img/ui/monitor-y.png" alt="" width="1600" height="1379">
+    <div class="scr"><video id="vid" src="video/afterglow.mp4" poster="img/afterglow-poster.jpg?v=2" muted loop playsinline preload="metadata" aria-label="Afterglow : 머무름의 잔상 영상"></video><button class="vbig" id="vBig" aria-label="영상 재생">▶</button><div class="vctl"><button id="vPlay" aria-label="일시정지">❚❚</button><button id="vSnd" aria-label="소리 켜기">소리 켜기</button></div></div>
+    <img class="bub" src="img/ui/bubble-y.png" alt="Afterglow : 머무름의 잔상" style="width:38.98%">
+    <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
+  </div>
+</section>
+
+<style>
+.p4{max-width:1560px;margin:0 auto;padding:clamp(48px,8vw,96px) clamp(16px,5.5vw,104px) clamp(40px,6vw,110px);display:grid;grid-template-columns:minmax(0,815fr) minmax(0,430fr);gap:clamp(32px,13vw,250px);align-items:start}
+.p4 .shot{border:2px solid var(--ink)}
+@media(min-width:1101px) and (max-width:1300px){.p4{gap:5vw;grid-template-columns:minmax(0,700fr) minmax(0,430fr)}}
+@media(min-width:1101px){.p4 .info{font-size:var(--fs,16px)}.p4 .info dl{font-size:1.25em;gap:.85em 1em}.p4 .info h4{font-size:1.25em;margin:1.3em 0 .5em}.p4 .info .ov{font-size:.92em}.p4 .info .tl{width:2.5em;height:2.5em;font-size:1.05em}.p4 .info .grp{margin-top:2.4em}}
+.info .bar{display:block;width:40px;height:5px;background:var(--ink)}
+.info dl{grid-template-columns:auto 1fr;gap:clamp(10px,1.3vw,18px) 16px;margin:14px 0 0;font-size:clamp(15px,1.2vw,20px);align-items:center}
+.info dt{font-weight:600}.info dd{color:var(--ink)}
+.info .tl{width:clamp(30px,2.6vw,48px);height:clamp(30px,2.6vw,48px);font-size:clamp(13px,1.1vw,20px);border-radius:8px}
+.info .tools{gap:3px}
+.info .grp{margin-top:clamp(36px,3.5vw,56px)}
+.info h4{margin:28px 0 8px;font-size:clamp(15px,1.2vw,20px);font-weight:600}
+.info .ov{margin:0;font-size:clamp(13px,.85vw,15px);line-height:1.6;text-align:justify;color:#55505a}
+@media(max-width:1100px){.p4{grid-template-columns:1fr}}
+.strip-wrap{position:relative;padding-bottom:clamp(48px,7vw,90px)}
+.strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;user-select:none}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{cursor:grabbing;scroll-snap-type:none}
+.strip .zoom{flex:0 0 clamp(240px,21vw,400px);scroll-snap-align:start;border:2px solid var(--ink)}
+.strip img{aspect-ratio:1456/816;object-fit:cover;width:100%;pointer-events:none}
+.strip .zoom:hover img{transform:none}
+.sbtn{position:absolute;top:calc(50% - clamp(24px,3.5vw,45px));translate:0 -50%;width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:rgba(255,255,255,.9);color:var(--ink);font-size:24px;line-height:1;display:grid;place-items:center;z-index:2}
+.sbtn.pv{left:12px}.sbtn.nx{right:12px}
+.sbtn[disabled]{opacity:0;pointer-events:none}
+</style>
+<div class="band" style="--k:var(--y);--c:var(--y)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">DIGITAL MEDIA</span></div></div>
+<section style="--k:#f5b041">
+  <div class="p4">
+    <button class="zoom shot" data-src="img/afterglow-moon2.jpg" data-cap="Afterglow : 머무름의 잔상 — To the Moon"><img src="img/afterglow-moon2.jpg" alt="픽셀 그리드 속 초록 달과 TO THE MOON 화면" width="1456" height="816" loading="lazy"></button>
+    <div class="info">
+      <span class="bar"></span>
+      <dl>
+        <dt>작업 기간</dt><dd>2026. 03 - 2026. 10</dd>
+        <dt>기여도</dt><dd>1인&nbsp; 100%</dd>
+        <dt>INFO</dt><dd>Animation, Lyric Video</dd>
+        <dt>TOOL</dt><dd><div class="tools"><span class="tl">Ps</span><span class="tl ai">Ai</span><span class="tl pr">Pr</span><img class="tl mj" src="img/tool-midjourney.png" alt="Midjourney" title="Midjourney" width="26" height="26"></div></dd>
+      </dl>
+      <div class="grp">
+        <span class="bar"></span>
+        <dl><dt>KEYWORD</dt><dd>고독함 · 잔상 · 꿈</dd></dl>
+        <h4>OVERVIEW</h4>
+        <p class="ov">극도로 발달한 디지털 시스템 속의 공허함을 배경으로, 게임 《사이버펑크 2077》의 삽입곡 〈I Really Want to Stay at Your House〉가 지닌 애절한 정서를 시각화한 작품이다. 완벽하게 통제되는 차가운 디지털 시스템과 통제 불가능한 인간의 원초적 감정 간의 충돌을 AI를 활용해 감각적으로 연출하여 보는 이에게 묵직한 서사와 깊은 여운을 전달한다.</p>
+      </div>
+    </div>
+  </div>
+  <div class="strip-wrap">
+    <div class="strip" id="strip" tabindex="0" aria-label="Afterglow 장면 이미지, 좌우로 넘겨 보기"></div>
+    <button class="sbtn pv" id="sPrev" aria-label="이전 장면">‹</button>
+    <button class="sbtn nx" id="sNext" aria-label="다음 장면">›</button>
+  </div>
+</section>
+
+<div class="band" style="--k:var(--y);--c:var(--y)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">DIGITAL MEDIA</span></div></div>
+<section class="proj wrap">
+  <div class="grid g4" id="stills" style="margin-top:0"></div>
+</section>
+
+<style>
+.pg{max-width:1560px;margin:0 auto;padding:clamp(48px,7vw,100px) clamp(16px,5.5vw,104px)}
+.pg .ov{margin:0;font-size:clamp(13px,.85vw,15px);line-height:1.65;text-align:justify;color:#55505a}
+.pg .ov+.ov{margin-top:1em}
+.pg h4{margin:14px 0 10px;font-size:clamp(14px,1.05vw,18px);font-weight:700}
+.pg .bar{display:block;width:34px;height:4px;background:var(--ink)}
+.pg .info dl{margin-top:14px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.1vw,20px)}
+.pp{display:grid;grid-template-columns:minmax(0,1065fr) minmax(0,345fr);gap:clamp(24px,8vw,150px);align-items:stretch}
+.pp .txt{display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.pp .poster{border:1.5px solid var(--ink)}
+.tp{position:relative}
+.tp .tape{position:absolute;z-index:2;height:auto;pointer-events:none}
+@media(max-width:820px){.pp{grid-template-columns:1fr}}
+.col10{position:relative;container-type:inline-size;max-width:1615px;margin:0 auto;display:grid;grid-template-columns:minmax(0,881fr) minmax(0,350fr) minmax(0,350fr);grid-template-rows:auto auto;gap:1.05cqw}
+.col10 .zoom{aspect-ratio:var(--ar,350/322);border:1.5px solid var(--ink);overflow:hidden;background:#fff}
+.col10 .zoom:nth-child(1),.col10 .zoom:nth-child(4){--ar:881/322}
+.col10 .zoom:nth-child(4){grid-column:1;grid-row:2}
+.col10 img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
+.col10 .pin,.col10 .clip{position:absolute;height:auto;pointer-events:none;z-index:2}
+.col10 .pin{left:-2%;top:-7.43%;width:4.71%}
+.col10 .clip{left:94.69%;top:87.92%;width:8.84%}
+@media(max-width:700px){.col10{grid-template-columns:1fr 1fr}.col10 .zoom:nth-child(1),.col10 .zoom:nth-child(4){grid-column:1/-1;grid-row:auto}}
+.chars{position:relative}
+.chars{container-type:inline-size}
+.chars .txt{position:absolute;left:74.1%;top:7.2%;width:18.2%}
+@media(min-width:901px){.chars .txt{top:2.08%;width:18.2%;font-size:calc(var(--k,1)*1cqw)}.chars .txt h4{font-size:1.25em;margin:.9em 0 .7em}.chars .txt .ov{font-size:1em;line-height:1.55}.chars .txt .bar{width:2.2em;height:.28em}}
+.sheet{position:relative;aspect-ratio:1920/830}
+.sheet img{position:absolute;height:auto;display:block}
+.sheet .board,.sheet .tag{pointer-events:none}
+.sheet .spr{transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.9,.5,1),filter .3s;will-change:transform;cursor:pointer}
+.sheet .spr:hover,.sheet .spr.pop{transform:translateY(-8%) rotate(var(--r,-4deg)) scale(1.1);filter:drop-shadow(0 12px 10px rgba(70,50,50,.2));z-index:3}
+@media(max-width:900px){.chars .txt{position:static;width:auto;margin-top:24px}}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,.9vw,16px);max-width:1328px;margin:0 auto}
+.books .zoom{border:1px solid #9a9599}
+.books .info{align-self:end;padding:0 0 0 clamp(12px,3vw,48px)}
+.books .info dl{font-size:clamp(12px,1vw,17px)}
+@media(max-width:700px){.books{grid-template-columns:repeat(2,minmax(0,1fr))}.books .info{grid-column:1/-1;padding:16px 0 0}}
+.dut{display:grid;grid-template-columns:minmax(0,612fr) minmax(0,743fr);gap:clamp(24px,8.5vw,165px);align-items:stretch}
+.dut>.ps{align-self:end;display:grid;grid-template-columns:minmax(0,1166fr) minmax(0,1166fr);column-gap:calc(242/2574*100%)}
+.dut>div{display:flex;flex-direction:column}
+.dut .ps .zoom,.dut .sk .zoom{border:1.5px solid var(--ink);background:#fff}
+.dut .ps img{aspect-ratio:1061/2813;object-fit:cover;width:100%}
+.dut .sk img{aspect-ratio:2126/3000;object-fit:cover;width:100%}
+.dut .sk{margin-top:auto;padding-top:clamp(20px,2.5vw,48px)}
+.dut .tx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3.4vw,66px)}
+.dut .sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3.4vw,66px)}
+@media(max-width:820px){.dut{grid-template-columns:1fr}.dut .tx{grid-template-columns:1fr}}
+</style>
+
+<!-- ADVERTISING -->
+<div class="band" id="advertising" style="--k:#bfe39a;--c:var(--g)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">ADVERTISING</span></div></div>
+<section class="proj wrap" style="--k:#c9b3ee">
+  <div class="stage">
+    <img class="mon" src="img/ui/monitor-g.png" alt="" width="1600" height="1379">
+    <div class="scr"><button class="zoom" data-src="img/screen-travel.jpg" data-cap="가볼까, 어디로든! — GERMANY · IRELAND" style="--op:50% 0%"><img src="img/screen-travel.jpg" alt="독일, 아일랜드 여행 포스터" loading="lazy"></button></div>
+    <img class="bub" src="img/ui/bubble-g.png" alt="가볼까, 어디로든!" style="width:31.68%">
+    <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
+  </div>
+</section>
+
+<div class="band" style="--k:#bfe39a;--c:var(--g)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">ADVERTISING</span></div></div>
+<section class="pg">
+  <div class="pp">
+    <div class="duo">
+      <div class="tp"><button class="zoom poster" data-src="img/travel-france.jpg" data-cap="FRANCE — 가볼까, 어디로든!"><img src="img/travel-france.jpg" alt="프랑스 여행 포스터" width="1400" height="1982" loading="lazy"></button><img class="tape" src="img/ui/tape-france.png" alt="" style="left:-6.9%;top:-2.2%;width:33.9%"></div>
+      <div class="tp"><button class="zoom poster" data-src="img/travel-italy.jpg" data-cap="ITALY — 가볼까, 어디로든!"><img src="img/travel-italy.jpg" alt="이탈리아 여행 포스터" width="1400" height="1982" loading="lazy"></button><img class="tape" src="img/ui/tape-italia.png" alt="" style="left:70.9%;top:90.7%;width:33.8%"></div>
+    </div>
+    <div class="txt">
+      <div>
+        <span class="bar"></span>
+        <h4>OVERVIEW</h4>
+        <p class="ov">누구나 삶 속에서 한 번쯤 동경하며 가보기를 꿈꾸는 여행지가 있다. ‘여행’이라는 전 세대 공감대의 관심사에서 출발한 본 프로젝트의 첫 번째 여정은 프랑스와 이탈리아다.</p>
+        <p class="ov">각 국가가 지닌 고유한 로컬 감성과 다채로운 분위기를 포착하여, 우리에게 일상적으로 익숙한 사물들의 재구성을 통한 그래픽으로 풀어냈다.</p>
+        <p class="ov">낯익은 오브제들이 만들어내는 이색적인 시각적 은유는 두 나라의 낭만적인 풍경과 머금고 있는 서사를 생생하게 환기시키며, 관객으로 하여금 일상을 벗어난 여행의 설렘과 여운을 강렬하게 체감할 수 있도록 유도한다.</p>
+      </div>
+      <div class="info">
+        <span class="bar"></span>
+        <dl>
+          <dt>작업 기간</dt><dd>2026. 03 - 2026. 12</dd>
+          <dt>기여도</dt><dd>1인&nbsp; 100%</dd>
+          <dt>INFO</dt><dd>Advertising Poster</dd>
+          <dt>TOOL</dt><dd><div class="tools"><span class="tl">Ps</span><span class="tl ai">Ai</span></div></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" style="--k:#bfe39a;--c:var(--g)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">ADVERTISING</span></div></div>
+<section class="pg">
+  <div class="pp">
+    <div class="duo">
+      <div class="tp"><button class="zoom poster" data-src="img/butter.jpg" data-cap="Over The Butter"><img src="img/butter.jpg" alt="Over The Butter 베이커리 포스터" width="1400" height="1982" loading="lazy"></button><img class="tape" src="img/ui/tape-bakery.png" alt="" style="left:-5.4%;top:91.6%;width:33.9%"></div>
+      <div class="tp"><button class="zoom poster" data-src="img/busan.jpg" data-cap="부산일러스트레이션 페어 V.8"><img src="img/busan.jpg" alt="부산일러스트레이션 페어 V.8 포스터" width="1400" height="1982" loading="lazy"></button><img class="tape" src="img/ui/tape-event.png" alt="" style="left:72.2%;top:-3.5%;width:33.5%"></div>
+    </div>
+    <div class="txt" style="justify-content:flex-start;gap:clamp(32px,4vw,64px)">
+      <div>
+        <span class="bar"></span>
+        <h4>OVER THE BUTTER</h4>
+        <p class="ov">너무나도 황홀해서 하늘을 둥둥 떠다니는 듯한 느낌을 뜻하는 관용구 ‘over the moon’에서 따온 가상의 베이커리 브랜드.</p>
+        <p class="ov">노란색, 주황색, 붉은색과 같은 따뜻한 색감이 달콤하면서도 고소한 버터 냄새가 이끄는 길을 따라 자연스럽게 발걸음이 머물게 되는 정겨운 골목길의 빵집을 연상시킨다.</p>
+      </div>
+      <div>
+        <span class="bar"></span>
+        <h4>부산일러스트레이션 페어 V.8</h4>
+        <p class="ov">일러스트레이션페어의 핵심은 많은 작가의 작업물이 다양한 굿즈로 재탄생해 소비자와 만난다는 현장성에 있다. 그러나 기존 홍보물은 일러스트레이션이라는 장르에만 매몰되어 처음 방문하는 관람객에게 행사의 구체적인 경험을 전달하지 못하는 한계가 있었다. 이러한 간극을 해소하고자 실제 현장에서 가장 높은 비중과 호응을 얻는 문구류 굿즈를 전면에 내세워, 행사의 정체성과 즐거움을 직관적으로 인지할 수 있는 포스터를 제작했다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDING -->
+<div class="band" id="branding" style="--k:#6aaedb;--c:var(--b)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">BRANDING</span></div></div>
+<section class="proj wrap" style="--k:#7dbbe3">
+  <div class="stage">
+    <img class="mon" src="img/ui/monitor-b.png" alt="" width="1600" height="1379">
+    <div class="scr"><button class="zoom" data-src="img/screen-floflo.jpg" data-cap="FLOFLO — Hello, My Little Forest!" style="--op:50% 46%"><img src="img/screen-floflo.jpg" alt="FLOFLO 로고와 채소를 든 아이" loading="lazy"></button></div>
+    <img class="bub" src="img/ui/bubble-b.png" alt="맛있는 풍경, 즐거운 한입!" style="width:38.98%">
+    <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
+  </div>
+</section>
+
+<div class="band" style="--k:#6aaedb;--c:var(--b)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">BRANDING</span></div></div>
+<section class="pg">
+  <div class="col10">
+    <button class="zoom" data-src="img/floflo-leaflet.jpg" data-cap="FLOFLO — 리플렛" style="--op:50% 50%"><img src="img/floflo-leaflet.jpg" alt="FLOFLO 리플렛 목업" loading="lazy"></button>
+    <button class="zoom" data-src="img/floflo-cards.jpg" data-cap="FLOFLO — 맛 탐험 카드" style="--op:55% 50%"><img src="img/floflo-cards.jpg" alt="FLOFLO 채소 카드 목업" loading="lazy"></button>
+    <button class="zoom" data-src="img/floflo-tshirt.jpg" data-cap="FLOFLO — 티셔츠" style="--op:50% 50%"><img src="img/floflo-tshirt.jpg" alt="FLOFLO 아이콘 티셔츠 목업" loading="lazy"></button>
+    <button class="zoom" data-src="img/floflo-map.jpg" data-cap="FLOFLO — 맛 탐험 지도" style="--op:45% 65%"><img src="img/floflo-map.jpg" alt="맛 탐험 지도에 당근 펜으로 표시하는 아이" loading="lazy"></button>
+    <button class="zoom" data-src="img/floflo-board.jpg" data-cap="FLOFLO — 숲의 조각 수집판" style="--op:50% 50%"><img src="img/floflo-board.jpg" alt="당근 모양 스티커 수집판 목업" loading="lazy"></button>
+    <button class="zoom" data-src="img/floflo-sticker.jpg" data-cap="FLOFLO — 캐릭터 스티커" style="--op:72% 55%"><img src="img/floflo-sticker.jpg" alt="노트북에 붙은 FLOFLO 캐릭터 스티커" loading="lazy"></button>
+    <img class="pin" src="img/ui/pin.png" alt="">
+    <img class="clip" src="img/ui/clip.png" alt="">
+  </div>
+</section>
+
+<div class="band" style="--k:#6aaedb;--c:var(--b)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">BRANDING</span></div></div>
+<section class="pg">
+  <div class="chars">
+    <div class="sheet" role="img" aria-label="FLOFLO 캐릭터 시트: 버섯 모자와 탐험 모자를 쓴 두 아이, 표정 6가지, 채소 아이콘, 공부·식사·투정 포즈">
+      <img class="board" src="img/chars/board.png" alt="" style="left:5.238%;top:55.027%;width:25.012%">
+      <img class="spr" src="img/chars/c01.png" alt="" style="left:6.725%;top:2.082%;width:14.8%;--r:4deg">
+      <img class="spr" src="img/chars/c02.png" alt="" style="left:20.887%;top:6.333%;width:18.4%;--r:-4deg">
+      <img class="spr" src="img/chars/c03.png" alt="" style="left:41.675%;top:8.27%;width:8.4%;--r:4deg">
+      <img class="spr" src="img/chars/c04.png" alt="" style="left:51.087%;top:8.27%;width:8.4%;--r:-4deg">
+      <img class="spr" src="img/chars/c05.png" alt="" style="left:60.5%;top:8.27%;width:8.4%;--r:4deg">
+      <img class="spr" src="img/chars/c06.png" alt="" style="left:41.263%;top:30.593%;width:8.787%;--r:-4deg">
+      <img class="spr" src="img/chars/c07.png" alt="" style="left:50.9%;top:30.593%;width:8.775%;--r:4deg">
+      <img class="spr" src="img/chars/c08.png" alt="" style="left:60.525%;top:30.593%;width:8.787%;--r:-4deg">
+      <img class="spr" src="img/chars/c09.png" alt="" style="left:82.962%;top:63.325%;width:10.312%;--r:4deg">
+      <img class="spr" src="img/chars/c10.png" alt="" style="left:64.225%;top:66.188%;width:8.912%;--r:-4deg">
+      <img class="spr" src="img/chars/c11.png" alt="" style="left:17.562%;top:67.402%;width:2.188%;--r:4deg">
+      <img class="spr" src="img/chars/c12.png" alt="" style="left:75.5%;top:67.634%;width:6.487%;--r:-4deg">
+      <img class="spr" src="img/chars/c13.png" alt="" style="left:25.938%;top:68.096%;width:2.675%;--r:4deg">
+      <img class="spr" src="img/chars/c14.png" alt="" style="left:12.488%;top:68.443%;width:3.4%;--r:-4deg">
+      <img class="spr" src="img/chars/c15.png" alt="" style="left:53.712%;top:68.646%;width:9.975%;--r:4deg">
+      <img class="spr" src="img/chars/c16.png" alt="" style="left:21.488%;top:68.848%;width:3.625%;--r:-4deg">
+      <img class="spr" src="img/chars/c17.png" alt="" style="left:43.075%;top:70.005%;width:8.9%;--r:4deg">
+      <img class="spr" src="img/chars/c18.png" alt="" style="left:32.925%;top:70.554%;width:9.9%;--r:-4deg">
+      <img class="spr" src="img/chars/c19.png" alt="" style="left:9.55%;top:73.59%;width:4.713%;--r:4deg">
+      <img class="spr" src="img/chars/c20.png" alt="" style="left:21.125%;top:82.757%;width:3.087%;--r:-4deg">
+      <img class="spr" src="img/chars/c21.png" alt="" style="left:15.413%;top:83.219%;width:4.312%;--r:4deg">
+      <img class="spr" src="img/chars/c22.png" alt="" style="left:10.475%;top:84.867%;width:4.575%;--r:-4deg">
+      <img class="spr" src="img/chars/c23.png" alt="" style="left:25.025%;top:85.619%;width:3.3%;--r:4deg">
+      <img class="tag" src="img/chars/tag-studying.png" alt="STUDYING" style="left:35.43%;top:61.6%;width:5.99%">
+      <img class="tag" src="img/chars/tag-eating.png" alt="EATING" style="left:56.23%;top:61.6%;width:5.99%">
+      <img class="tag" src="img/chars/tag-fighting.png" alt="FIGHTING" style="left:75.19%;top:61.6%;width:5.99%">
+    </div>
+    <div class="txt">
+      <span class="bar"></span>
+      <h4>채소 기피 아동을 위한 ‘식탁 위 작은 숲’</h4>
+      <p class="ov">어린 시절 접시에서 싫어하는 채소를 하나하나 골라내던 사소한 기억에서 출발한 ‘FLOFLO’는 아이들에게 채소를 강요된 영양소가 아닌 탐험해야 할 미지의 공간으로 재정의하는 편식 습관 개선 브랜딩 프로젝트다.</p>
+      <p class="ov">식탁이라는 일상적인 공간을 하나의 거대한 숲으로 설정하고, 식재료의 특별하고 유기적인 맛과 형태를 감각적인 시각 언어로 풀어낸다. 이는 단순히 채소를 친숙하게 만드는 것을 넘어, 아이들이 능동적으로 음식과 교감하며 새로운 관계를 맺을 수 있는 독창적인 시각적 세계관을 제시한다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL -->
+<div class="band" id="editorial" style="--k:#e06a87;--c:var(--p)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">EDITORIAL</span></div></div>
+<section class="proj wrap" style="--k:#e98aa0">
+  <div class="stage">
+    <img class="mon" src="img/ui/monitor-p.png" alt="" width="1600" height="1379">
+    <div class="scr"><button class="zoom" data-src="img/screen-dut.jpg?v=2" data-cap="덧·덧·덧 — 크로스워드 퍼즐 BY 아이브" style="--op:50% 6%"><img src="img/screen-dut.jpg?v=2" alt="하트 모양 크로스워드 퍼즐 페이지" loading="lazy"></button></div>
+    <img class="bub" src="img/ui/bubble-p.png" alt="토박이말로 다시 부르는 노래" style="width:38.98%">
+    <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
+  </div>
+</section>
+
+<div class="band" style="--k:#e06a87;--c:var(--p)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">EDITORIAL</span></div></div>
+<section class="pg">
+  <div class="books">
+    <div id="book" style="display:contents"></div>
+    <div class="info">
+      <span class="bar"></span>
+      <dl>
+        <dt>작업 기간</dt><dd>2026. 03 - 2026. 10</dd>
+        <dt>기여도</dt><dd>1인&nbsp; 100%</dd>
+        <dt>INFO</dt><dd>Editorial Design</dd>
+        <dt>TOOL</dt><dd><div class="tools"><span class="tl">Ps</span><span class="tl ai">Ai</span><span class="tl id">Id</span></div></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<div class="band" style="--k:#e06a87;--c:var(--p)"><div class="wrap"><span class="small">PORTFOLIO</span><span class="chip">EDITORIAL</span></div></div>
+<section class="pg">
+  <div class="dut">
+    <div class="ps">
+      <button class="zoom" data-src="img/dut-poster1.jpg?v=2" data-cap="덧·덧·덧 — 단디 포스터"><img src="img/dut-poster1.jpg?v=2" alt="MP3 플레이어와 이어폰 그래픽 세로 포스터" width="900" height="2386" loading="lazy"></button>
+      <button class="zoom" data-src="img/dut-poster2.jpg?v=2" data-cap="덧·덧·덧 — 운수 좋은 나 포스터"><img src="img/dut-poster2.jpg?v=2" alt="네잎클로버와 장바구니 그래픽 세로 포스터" width="900" height="2397" loading="lazy"></button>
+    </div>
+    <div>
+      <div class="tx">
+        <div>
+          <span class="bar"></span>
+          <h4>덧 · 덧 · 덧</h4>
+          <p class="ov">최근 K-pop 가사에서는 직관적인 한국어보다 바로 이해하기 어려운 외국어가 주를 이루는 경향이 뚜렷해지고 있다. 《덧·덧·덧》은 이러한 흐름 속에서 한국어가 비주류로 밀려나는 현상에 물음을 던지며 시작한 타이포그래피 프로세스 북이다. 각 곡의 타이포그래피가 어떤 과정을 거쳐 완성되었는지 또한 담아냈다.</p>
+        </div>
+        <p class="ov">3-5세대 걸그룹인 아이브, 아일릿, 트와이스의 영어 가사를 익숙한 우리말과 부산 사투리로 덧입히고 재해석하는 과정을 통해, 일상 속에 숨겨진 한국어 고유의 가치와 친근한 매력을 되살리는 데 집중했다. 낯설지만 한편으로는 정겨운 사투리 가사가 주는 위트와 에너지를 과감한 타이포그래피와 각 노래가 가지고 있는 감각적 그래픽으로 풀어냄으로써, 한글이 지닌 뛰어난 조형적 아름다움과 트렌디한 디자인 가능성을 동시에 증명하고자 했다.</p>
+      </div>
+      <div class="sk">
+        <button class="zoom" data-src="img/dut-sketch1.jpg?v=4" data-cap="덧·덧·덧 — 아이디어 스케치"><img src="img/dut-sketch1.jpg?v=4" alt="손글씨 타이포그래피 아이디어 스케치" width="1100" height="1552" loading="lazy"></button>
+        <button class="zoom" data-src="img/dut-sketch2.jpg?v=4" data-cap="덧·덧·덧 — 아이디어 스케치"><img src="img/dut-sketch2.jpg?v=4" alt="운수좋은나 타이포그래피 아이디어 스케치" width="1100" height="1552" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:#f3e8e4;padding-block:48px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer .logo{color:#f3e8e4;font-size:clamp(22px,4vw,40px)}
+footer a.up{color:#f3e8e4;font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid #f3e8e4;border-radius:99px;padding:8px 18px}
+footer p{margin:6px 0 0;font-size:13px;opacity:.7}
+</style>
+<footer>
+  <div class="wrap">
+    <div><span class="logo">HAESOL KIM</span><p>© 2026 Haesol Kim. All rights reserved.</p></div>
+    <a class="up" href="#top">맨 위로 ↑</a>
+  </div>
+</footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
+dialog::backdrop{background:rgba(30,26,32,.92)}
+.lb{position:absolute;inset:0;display:grid;grid-template-rows:1fr auto;place-items:center;padding:56px 64px 20px}
+.lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb p{color:#f3e8e4;margin:12px 0 0;font-size:14px;text-align:center}
+.lbtn{position:absolute;width:48px;height:48px;border-radius:50%;border:1.5px solid #f3e8e4;background:rgba(0,0,0,.3);color:#f3e8e4;font-size:22px;display:grid;place-items:center}
+.lbtn.x{top:12px;right:12px}.lbtn.pv{left:10px;top:50%}.lbtn.nx{right:10px;top:50%}
+@media(max-width:600px){.lb{padding:60px 8px 16px}.lbtn.pv,.lbtn.nx{top:auto;bottom:12px}}
+</style>
+<dialog id="lb" aria-label="이미지 크게 보기">
+  <div class="lb"><img id="lbImg" alt=""><p id="lbCap"></p></div>
+  <button class="lbtn x" id="lbX" aria-label="닫기">✕</button>
+  <button class="lbtn pv" id="lbP" aria-label="이전 이미지">‹</button>
+  <button class="lbtn nx" id="lbN" aria-label="다음 이미지">›</button>
+</dialog>
+
+<script>
+{
+  const hdr=document.querySelector("header.top"), cov=document.getElementById("toc");
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(([e])=>hdr.classList.toggle("on",!e.isIntersecting&&e.boundingClientRect.top<0));io.observe(cov);}else hdr.classList.add("on");
+  const stills = Array.from({length:12},(_, i)=>String(i+1).padStart(2,'0'));
+  document.getElementById('stills').innerHTML = stills.map(n=>`<button class="zoom" data-src="img/afterglow-still${n}.jpg?v=2" data-cap="Afterglow : 머무름의 잔상 — Still ${n}"><img src="img/afterglow-still${n}.jpg?v=2" alt="Afterglow 스틸컷 ${n}" width="1456" height="816" loading="lazy"></button>`).join('');
+  document.getElementById('book').innerHTML = Array.from({length:8},(_, i)=>`<button class="zoom" data-src="img/dut-book${i+1}.jpg?v=2" data-cap="덧·덧·덧 — 프로세스 북 ${i+1}"><img src="img/dut-book${i+1}.jpg?v=2" alt="덧덧덧 프로세스 북 목업 ${i+1}" width="1800" height="1140" loading="lazy"></button>`).join('');
+
+  const strip=document.getElementById('strip');
+  strip.innerHTML=[1,2,3,4,5].map(n=>`<button class="zoom" data-src="img/afterglow-strip${n}.jpg" data-cap="Afterglow : 머무름의 잔상 — Scene ${n}"><img src="img/afterglow-strip${n}.jpg" alt="Afterglow 장면 ${n}" width="1456" height="816" loading="lazy" draggable="false"></button>`).join('');
+  const step=d=>{const w=strip.firstElementChild.getBoundingClientRect().width+6;strip.scrollBy({left:d*w,behavior:'smooth'})};
+  const sp=document.getElementById('sPrev'),sn=document.getElementById('sNext');
+  const upd=()=>{sp.disabled=strip.scrollLeft<4;sn.disabled=strip.scrollLeft+strip.clientWidth>=strip.scrollWidth-4};
+  sp.onclick=()=>step(-1);sn.onclick=()=>step(1);
+  strip.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+  let down=false,sx=0,sl=0,moved=0;
+  strip.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=strip.scrollLeft});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){strip.classList.add('drag');moved=1}strip.scrollLeft=sl-dx});
+  addEventListener('pointerup',()=>{if(!down)return;down=false;if(strip.classList.contains('drag')){strip.classList.remove('drag');const w=strip.firstElementChild.getBoundingClientRect().width+6;strip.scrollTo({left:Math.round(strip.scrollLeft/w)*w,behavior:'smooth'})}});
+  strip.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=0}},true);
+
+  const vid=document.getElementById('vid'),vp=document.getElementById('vPlay'),vs=document.getElementById('vSnd');
+  if(vid){
+    const vb=document.getElementById('vBig');
+    const sync=()=>{vb.classList.toggle('off',!vid.paused);vp.textContent=vid.paused?'▶':'❚❚';vp.setAttribute('aria-label',vid.paused?'재생':'일시정지');vs.textContent=vid.muted?'소리 켜기':'소리 끄기';vs.setAttribute('aria-label',vs.textContent)};
+    const toggle=()=>{if(vid.paused){vid.play().catch(()=>{})}else vid.pause()};
+    vp.onclick=toggle;vid.onclick=toggle;vb.onclick=()=>{vid.muted=false;vid.play().catch(()=>{vid.muted=true;vid.play().catch(()=>{})});};
+    vs.onclick=()=>{vid.muted=!vid.muted;if(!vid.muted&&vid.paused)vid.play().catch(()=>{});sync()};
+    ['play','pause','volumechange'].forEach(e=>vid.addEventListener(e,sync));sync();
+  }
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+    const toc=document.getElementById('toc'),fh=toc.querySelector('.fhand'),tsvg=toc.querySelector('svg');
+    const place=e=>{const r=toc.getBoundingClientRect(),w=150*tsvg.clientWidth/1872;fh.style.width=w+'px';fh.style.translate=(e.clientX-r.left-w*.353)+'px '+(e.clientY-r.top)+'px'};
+    toc.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;place(e);toc.classList.add('follow')});
+    toc.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')place(e)});
+    toc.addEventListener('pointerleave',()=>toc.classList.remove('follow'));
+    const g=document.createElement('img'),S=[...document.querySelectorAll('.stage')].map(st=>({st,c:st.querySelector('.cur'),r:0}));
+    g.src=S[0].c.src;g.alt='';g.className='gcur';g.setAttribute('aria-hidden','true');document.body.appendChild(g);
+    let cur=null,lx=null,ly=null,back;
+    const set=n=>{if(n===cur)return;const prev=cur;cur=n;clearTimeout(back);
+      if(n){if(prev)prev.c.style.opacity='';const r=n.c.getBoundingClientRect();g.style.transition='none';g.style.width=r.width+'px';g.style.translate=(lx??r.left)+'px '+(ly??r.top)+'px';g.classList.add('show');n.c.style.opacity=0;document.documentElement.classList.add('gfollow')}
+      else{const r=prev.c.getBoundingClientRect();g.style.transition='translate .45s ease';g.style.translate=r.left+'px '+r.top+'px';document.documentElement.classList.remove('gfollow');back=setTimeout(()=>{g.classList.remove('show');prev.c.style.opacity='';g.style.transition='none'},460)}};
+    addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;lx=e.clientX;ly=e.clientY;if(cur){g.style.transition='none';g.style.width=cur.c.getBoundingClientRect().width+'px';g.style.translate=lx+'px '+ly+'px'}});
+    const io=new IntersectionObserver(es=>{es.forEach(en=>{const o=S.find(x=>x.st===en.target);if(o)o.r=en.intersectionRatio});const best=S.reduce((a,b)=>b.r>(a?a.r:0)?b:a,null);set(best&&best.r>=.5?best:null)},{threshold:[0,.25,.5,.75,1]});
+    S.forEach(o=>io.observe(o.st));
+  }
+  {
+    const p4=document.querySelector('.p4'),shot=p4.querySelector('.shot'),info=p4.querySelector('.info');
+    const fit=()=>{
+      if(innerWidth<=1100){p4.style.removeProperty('--fs');return}
+      const H=shot.getBoundingClientRect().height;let lo=6,hi=28;
+      for(let i=0;i<16;i++){const m=(lo+hi)/2;p4.style.setProperty('--fs',m+'px');if(info.offsetHeight>H)hi=m;else lo=m}
+      p4.style.setProperty('--fs',lo+'px');
+    };
+    let t;const ro=new ResizeObserver(()=>{cancelAnimationFrame(t);t=requestAnimationFrame(fit)});ro.observe(shot);
+    document.fonts&&document.fonts.ready.then(fit);
+  }
+  document.querySelectorAll('.sheet .spr').forEach(sp=>sp.addEventListener('click',()=>{sp.classList.add('pop');clearTimeout(sp._t);sp._t=setTimeout(()=>sp.classList.remove('pop'),700)}));
+  {
+    const ch=document.querySelector('.chars'),tx=ch&&ch.querySelector('.txt');
+    const fitc=()=>{if(!tx)return;if(innerWidth<=900){ch.style.removeProperty('--k');ch.style.removeProperty('--lh');return}ch.style.removeProperty('--lh');
+      const H=ch.querySelector('.sheet').getBoundingClientRect().height*.5063*.9;let lo=.4,hi=2;
+      for(let i=0;i<16;i++){const m=(lo+hi)/2;ch.style.setProperty('--k',m);if(tx.offsetHeight>H)hi=m;else lo=m}
+      ch.style.setProperty('--k',lo);};
+    if(ch){new ResizeObserver(()=>requestAnimationFrame(fitc)).observe(ch);document.fonts&&document.fonts.ready.then(fitc);addEventListener('load',fitc)}
+  }
+  const dlg = document.getElementById('lb'), im = document.getElementById('lbImg'), cap = document.getElementById('lbCap');
+  let items = [], idx = 0;
+  const show = i => { idx = (i + items.length) % items.length; const b = items[idx]; im.src = b.dataset.src; im.alt = b.querySelector('img')?.alt || ''; cap.textContent = b.dataset.cap || ''; };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.zoom'); if (!b) return;
+    items = [...document.querySelectorAll('.zoom')];
+    show(items.indexOf(b));
+    try { dlg.showModal(); } catch (err) { dlg.setAttribute('open', ''); }
+  });
+  document.getElementById('lbX').onclick = () => dlg.close();
+  document.getElementById('lbP').onclick = () => show(idx - 1);
+  document.getElementById('lbN').onclick = () => show(idx + 1);
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('lb')) dlg.close(); });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+}
+</script>
+</body>
+</html>

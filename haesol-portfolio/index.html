@@ -150,6 +150,7 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
 .zoom{display:block;padding:0;border:0;background:none;width:100%;overflow:hidden}
 .zoom img{transition:transform .35s}
 .zoom:hover img{transform:scale(1.03)}
+#stills .zoom{border:2px solid var(--ink)}
 .grid{display:grid;gap:clamp(6px,1vw,12px);margin-top:clamp(28px,5vw,56px)}
 .g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:640px){.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -173,6 +174,12 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
 .stage .scr>*{display:block;width:100%;height:100%;padding:0;border:0}
 .stage .scr img,.stage .scr video{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
 .stage .scr .zoom:hover img{transform:none}
+.stage .scr.scroll{overflow-y:auto;overflow-x:hidden;scrollbar-color:#d1787e #fff}
+.stage .scr.scroll::-webkit-scrollbar{width:10px}
+.stage .scr.scroll::-webkit-scrollbar-track{background:#fff}
+.stage .scr.scroll::-webkit-scrollbar-thumb{background:#d1787e;border-radius:10px}
+.stage .scr.scroll>.zoom{height:auto}
+.stage .scr.scroll img{height:auto;object-fit:initial}
 .stage .scr>.vctl{position:absolute;left:2.5%;bottom:4%;width:auto;height:auto;display:flex;gap:6px;z-index:2}
 .vctl button{height:clamp(28px,2.6vw,36px);min-width:clamp(28px,2.6vw,36px);padding:0 10px;border-radius:99px;border:1.5px solid #fff;background:rgba(0,0,0,.55);color:#fff;font:600 clamp(11px,.9vw,13px) Pretendard,sans-serif;width:auto}
 .stage .scr>.vbig{position:absolute;left:50%;top:78%;translate:-50% -50%;width:clamp(48px,6vw,84px);height:clamp(48px,6vw,84px);border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.45);color:#fff;font-size:clamp(18px,2vw,30px);padding:0 0 0 .2em;z-index:2;transition:opacity .2s}
@@ -180,6 +187,8 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
 .vctl button:hover{background:rgba(0,0,0,.8)}
 .stage .bub{position:absolute;left:61.02%;top:12.08%;height:auto;z-index:4;transform-origin:2% 95%;transition:transform .45s cubic-bezier(.3,1.9,.5,1)}
 .stage .bub:hover{transform:scale(1.08) rotate(-4deg) translateY(-4%)}
+.stage .bub{cursor:pointer}
+.stage .bub.gone{transform:scale(.2) rotate(8deg);opacity:0;pointer-events:none;transition:transform .35s ease-in,opacity .3s ease-in}
 .stage .cur{position:absolute;left:62.5%;top:61%;width:7.3%;height:auto;z-index:3;pointer-events:none}
 </style>
 <!-- DIGITAL MEDIA -->
@@ -367,7 +376,7 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
 <section class="proj wrap" style="--k:#7dbbe3">
   <div class="stage">
     <img class="mon" src="img/ui/monitor-b.png" alt="" width="1600" height="1379">
-    <div class="scr"><button class="zoom" data-src="img/screen-floflo.jpg" data-cap="FLOFLO — Hello, My Little Forest!" style="--op:50% 46%"><img src="img/screen-floflo.jpg" alt="FLOFLO 로고와 채소를 든 아이" loading="lazy"></button></div>
+    <div class="scr"><button class="zoom" data-src="img/screen-floflo.jpg" data-cap="FLOFLO — Hello, My Little Forest!" style="--op:50% 41%"><img src="img/screen-floflo.jpg" alt="FLOFLO 로고와 채소를 든 아이" loading="lazy"></button></div>
     <img class="bub" src="img/ui/bubble-b.png" alt="맛있는 풍경, 즐거운 한입!" style="width:38.98%">
     <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
   </div>
@@ -433,7 +442,7 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
 <section class="proj wrap" style="--k:#e98aa0">
   <div class="stage">
     <img class="mon" src="img/ui/monitor-p.png" alt="" width="1600" height="1379">
-    <div class="scr"><button class="zoom" data-src="img/screen-dut.jpg?v=2" data-cap="덧·덧·덧 — 크로스워드 퍼즐 BY 아이브" style="--op:50% 6%"><img src="img/screen-dut.jpg?v=2" alt="하트 모양 크로스워드 퍼즐 페이지" loading="lazy"></button></div>
+    <div class="scr scroll"><button class="zoom" data-src="img/screen-dut.jpg?v=2" data-cap="덧·덧·덧 — 크로스워드 퍼즐 BY 아이브" style="--op:50% 6%"><img src="img/screen-dut.jpg?v=2" alt="하트 모양 크로스워드 퍼즐 페이지" loading="lazy"></button></div>
     <img class="bub" src="img/ui/bubble-p.png" alt="토박이말로 다시 부르는 노래" style="width:38.98%">
     <img class="cur" src="img/ui/cursor-arrow.png" alt="" width="190" height="300">
   </div>
@@ -473,7 +482,7 @@ dt{font-weight:700}dd{margin:0;text-align:right;color:#4a4650}
       </div>
       <div class="sk">
         <button class="zoom" data-src="img/dut-sketch1.jpg?v=4" data-cap="덧·덧·덧 — 아이디어 스케치"><img src="img/dut-sketch1.jpg?v=4" alt="손글씨 타이포그래피 아이디어 스케치" width="1100" height="1552" loading="lazy"></button>
-        <button class="zoom" data-src="img/dut-sketch2.jpg?v=4" data-cap="덧·덧·덧 — 아이디어 스케치"><img src="img/dut-sketch2.jpg?v=4" alt="운수좋은나 타이포그래피 아이디어 스케치" width="1100" height="1552" loading="lazy"></button>
+        <button class="zoom" data-src="img/dut-sketch2.jpg?v=5" data-cap="덧·덧·덧 — 아이디어 스케치"><img src="img/dut-sketch2.jpg?v=5" alt="운수좋은나 타이포그래피 아이디어 스케치" width="1100" height="1552" loading="lazy"></button>
       </div>
     </div>
   </div>
@@ -519,7 +528,7 @@ dialog::backdrop{background:rgba(30,26,32,.92)}
   document.getElementById('book').innerHTML = Array.from({length:8},(_, i)=>`<button class="zoom" data-src="img/dut-book${i+1}.jpg?v=2" data-cap="덧·덧·덧 — 프로세스 북 ${i+1}"><img src="img/dut-book${i+1}.jpg?v=2" alt="덧덧덧 프로세스 북 목업 ${i+1}" width="1800" height="1140" loading="lazy"></button>`).join('');
 
   const strip=document.getElementById('strip');
-  strip.innerHTML=[1,2,3,4,5].map(n=>`<button class="zoom" data-src="img/afterglow-strip${n}.jpg" data-cap="Afterglow : 머무름의 잔상 — Scene ${n}"><img src="img/afterglow-strip${n}.jpg" alt="Afterglow 장면 ${n}" width="1456" height="816" loading="lazy" draggable="false"></button>`).join('');
+  strip.innerHTML=[1,2,3,4,5,6].map(n=>`<button class="zoom" data-src="img/afterglow-strip${n}.jpg" data-cap="Afterglow : 머무름의 잔상 — Scene ${n}"><img src="img/afterglow-strip${n}.jpg" alt="Afterglow 장면 ${n}" width="1456" height="816" loading="lazy" draggable="false"></button>`).join('');
   const step=d=>{const w=strip.firstElementChild.getBoundingClientRect().width+6;strip.scrollBy({left:d*w,behavior:'smooth'})};
   const sp=document.getElementById('sPrev'),sn=document.getElementById('sNext');
   const upd=()=>{sp.disabled=strip.scrollLeft<4;sn.disabled=strip.scrollLeft+strip.clientWidth>=strip.scrollWidth-4};
@@ -577,6 +586,7 @@ dialog::backdrop{background:rgba(30,26,32,.92)}
       ch.style.setProperty('--k',lo);};
     if(ch){new ResizeObserver(()=>requestAnimationFrame(fitc)).observe(ch);document.fonts&&document.fonts.ready.then(fitc);addEventListener('load',fitc)}
   }
+  document.querySelectorAll('.stage .bub').forEach(b=>b.addEventListener('click',()=>b.classList.add('gone')));
   const dlg = document.getElementById('lb'), im = document.getElementById('lbImg'), cap = document.getElementById('lbCap');
   let items = [], idx = 0;
   const show = i => { idx = (i + items.length) % items.length; const b = items[idx]; im.src = b.dataset.src; im.alt = b.querySelector('img')?.alt || ''; cap.textContent = b.dataset.cap || ''; };
